@@ -28,4 +28,5 @@ RUN mkdir /opt/app/configuration
 RUN ["chown", "-R", "docker:docker", "/docs"]
 RUN ["chown", "-R", "docker:docker", "/opt/app"]
 USER docker
+ENV ELIXIR_ERL_OPTIONS="+S 1"
 ENTRYPOINT [ "/opt/app/codacy_credo/bin/codacy_credo", "start"]
